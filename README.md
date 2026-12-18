@@ -368,6 +368,3 @@ Passionate about Software Engineering, Full Stack Development and building inter
 
 ---
 
-⭐ If you find this project useful, consider giving this repository a star!
-
-**Learn • Build • Innovate • Grow**
